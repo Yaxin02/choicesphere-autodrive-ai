@@ -1,0 +1,29 @@
+# AutoDrive AI — Tesla FSD / BYD DiPilot inspired configuration
+
+autodrive:
+  autopilot_enabled: true
+  target_speed_kmh: 60.0
+  technology:
+    - "Tesla Vision — camera-only neural network perception"
+    - "BYD DiPilot — L2+ autonomous driving stack"
+    - "Occupancy Network — 3D scene from 2D cameras"
+    - "Behavior Prediction — trajectory forecasting"
+    - "End-to-End Policy — steering + throttle + brake"
+
+  perception:
+    lane_detection: true
+    vehicle_detection: true
+    traffic_light_detection: true
+    pedestrian_detection: true
+
+  overlay:
+    show_autopilot_banner: true
+    show_ai_messages: true
+    show_lane_lines: true
+    show_object_boxes: true
+    max_messages: 6
+
+  messages:
+    autopilot_engaged: "AUTOPILOT ENGAGED — No human driver required"
+    ai_control: "AI is fully controlling steering, throttle & braking"
+    lane_keeping: "AI lane keeping: vehicle centered — hands-free driving active"

@@ -1,0 +1,1510 @@
+{
+  "video_path": "/Users/yasinmokni/Desktop/Projects/AI_model/demo/autodrive/dashcam_input.mp4",
+  "output_video": "/Users/yasinmokni/Desktop/Projects/AI_model/demo/autodrive/output/autodrive_output.mp4",
+  "duration_sec": 15.0,
+  "total_frames": 360,
+  "autopilot_engaged_pct": 100.0,
+  "avg_speed_kmh": 39.771430212808625,
+  "frames": [
+    {
+      "frame_index": 0,
+      "timestamp_sec": 0.0,
+      "speed_kmh": 1.5,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 3 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 51m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 2 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.4875,
+            1.0,
+            1.35
+          ],
+          "distance_m": 50.75
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.6759,
+          "bbox": [
+            0.059718969555035126,
+            0.35,
+            0.10070257611241218,
+            0.4833333333333333
+          ],
+          "distance_m": 59.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.6728000000000001,
+          "bbox": [
+            0.8992974238875878,
+            0.35,
+            0.9402810304449649,
+            0.4833333333333333
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0008782201405152225,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 12,
+      "timestamp_sec": 0.5,
+      "speed_kmh": 21.61473946273327,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 20 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 22 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.00351288056206089,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 24,
+      "timestamp_sec": 1.0,
+      "speed_kmh": 41.75800643861294,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 40 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 42 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.010928961748633925,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 36,
+      "timestamp_sec": 1.5,
+      "speed_kmh": 52.15611340425574,
+      "target_speed_kmh": 52.15611340425574,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 55 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 52 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0012295081967212582,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 48,
+      "timestamp_sec": 2.0,
+      "speed_kmh": 52.6255172856375,
+      "target_speed_kmh": 52.6255172856375,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.00351288056206089,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 60,
+      "timestamp_sec": 2.5,
+      "speed_kmh": 52.94560722733314,
+      "target_speed_kmh": 52.94560722733314,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.010928961748633925,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 72,
+      "timestamp_sec": 3.0,
+      "speed_kmh": 53.21905322885538,
+      "target_speed_kmh": 53.21905322885538,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0012295081967212582,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 84,
+      "timestamp_sec": 3.5,
+      "speed_kmh": 53.363471710740924,
+      "target_speed_kmh": 53.363471710740924,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.00351288056206089,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 96,
+      "timestamp_sec": 4.0,
+      "speed_kmh": 54.02916716940784,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 52 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 54 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.010928961748633925,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 108,
+      "timestamp_sec": 4.5,
+      "speed_kmh": 54.52404379840121,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 53 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 55 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0012295081967212582,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 120,
+      "timestamp_sec": 5.0,
+      "speed_kmh": 54.817256344715325,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 53 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 55 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.00351288056206089,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 132,
+      "timestamp_sec": 5.5,
+      "speed_kmh": 55.05200249052344,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 53 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 55 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.001756440281030445,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 144,
+      "timestamp_sec": 6.0,
+      "speed_kmh": 55.694134328711016,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 54 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 56 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0014637002341920376,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 156,
+      "timestamp_sec": 6.5,
+      "speed_kmh": 56.11266907124648,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 54 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 56 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.002732240437158381,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 168,
+      "timestamp_sec": 7.0,
+      "speed_kmh": 56.42185547359599,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 55 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 56 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.002244340359094413,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 180,
+      "timestamp_sec": 7.5,
+      "speed_kmh": 56.6842904850218,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 55 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 57 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0015612802498047513,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 192,
+      "timestamp_sec": 8.0,
+      "speed_kmh": 52.06221021502715,
+      "target_speed_kmh": 52.06221021502715,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 55 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 52 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0010245901639344263,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 204,
+      "timestamp_sec": 8.5,
+      "speed_kmh": 4.06221021502715,
+      "target_speed_kmh": 1.218663064508145,
+      "autopilot_mode": "autopilot",
+      "primary_action": "brake",
+      "decision_command": "SLOW DOWN",
+      "decision_detail": "AI decision: braking \u2014 should stop soon",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: SLOW DOWN \u2014 should stop soon",
+        "Neural Network Perception: 1 traffic light red, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 8 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "RED LIGHT \u2014 AI DECISION: SLOW DOWN \u2192 SHOULD STOP",
+        "Speed: 4 km/h \u2192 target 0 km/h \u2014 SHOULD STOP"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_red",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.002732240437158381,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 216,
+      "timestamp_sec": 9.0,
+      "speed_kmh": 0.0,
+      "target_speed_kmh": 0.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "stop",
+      "decision_command": "STOP",
+      "decision_detail": "AI decision: vehicle must stop \u2014 no human needed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: STOP \u2014 no human needed",
+        "Neural Network Perception: 1 traffic light red, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "RED LIGHT \u2014 AI DECISION: STOP (vehicle halted)",
+        "Speed: 0 km/h \u2192 target 0 km/h \u2014 SHOULD STOP"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_red",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.00117096018735363,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 228,
+      "timestamp_sec": 9.5,
+      "speed_kmh": 0.0,
+      "target_speed_kmh": 0.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "stop",
+      "decision_command": "STOP",
+      "decision_detail": "AI decision: vehicle must stop \u2014 no human needed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: STOP \u2014 no human needed",
+        "Neural Network Perception: 1 traffic light red, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "RED LIGHT \u2014 AI DECISION: STOP (vehicle halted)",
+        "Speed: 0 km/h \u2192 target 0 km/h \u2014 SHOULD STOP"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_red",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0038056206088992973,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 240,
+      "timestamp_sec": 10.0,
+      "speed_kmh": 0.0,
+      "target_speed_kmh": 0.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "stop",
+      "decision_command": "STOP",
+      "decision_detail": "AI decision: vehicle must stop \u2014 no human needed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: STOP \u2014 no human needed",
+        "Neural Network Perception: 1 traffic light red, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "RED LIGHT \u2014 AI DECISION: STOP (vehicle halted)",
+        "Speed: 0 km/h \u2192 target 0 km/h \u2014 SHOULD STOP"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_red",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.008782201405152224,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 252,
+      "timestamp_sec": 10.5,
+      "speed_kmh": 0.0,
+      "target_speed_kmh": 0.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "stop",
+      "decision_command": "STOP",
+      "decision_detail": "AI decision: vehicle must stop \u2014 no human needed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: STOP \u2014 no human needed",
+        "Neural Network Perception: 1 traffic light red, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "RED LIGHT \u2014 AI DECISION: STOP (vehicle halted)",
+        "Speed: 0 km/h \u2192 target 0 km/h \u2014 SHOULD STOP"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_red",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.006928181108508933,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 264,
+      "timestamp_sec": 11.0,
+      "speed_kmh": 2.104234993457794,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 0 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 2 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0013661202185793237,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 276,
+      "timestamp_sec": 11.5,
+      "speed_kmh": 22.163414798676968,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 20 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 22 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.004879000780640081,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 288,
+      "timestamp_sec": 12.0,
+      "speed_kmh": 42.24593214690685,
+      "target_speed_kmh": 60.0,
+      "autopilot_mode": "autopilot",
+      "primary_action": "accelerate",
+      "decision_command": "MORE SPEED",
+      "decision_detail": "AI decision: increase speed \u2014 road is clear",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: MORE SPEED \u2014 road is clear",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI wants MORE SPEED \u2014 current 40 km/h, target 60 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 42 km/h \u2192 target 60 km/h \u2014 MORE SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.0016588602654177313,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 300,
+      "timestamp_sec": 12.5,
+      "speed_kmh": 52.461352870052124,
+      "target_speed_kmh": 52.461352870052124,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 52 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.005952380952380864,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 312,
+      "timestamp_sec": 13.0,
+      "speed_kmh": 52.80286760287638,
+      "target_speed_kmh": 52.80286760287638,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": 0.003366510538641686,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 324,
+      "timestamp_sec": 13.5,
+      "speed_kmh": 53.07517754080601,
+      "target_speed_kmh": 53.07517754080601,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0018540202966432918,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 336,
+      "timestamp_sec": 14.0,
+      "speed_kmh": 53.21023985807167,
+      "target_speed_kmh": 53.21023985807167,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 56 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.0020491803278688526,
+      "road_clear": true,
+      "human_required": false
+    },
+    {
+      "frame_index": 348,
+      "timestamp_sec": 14.5,
+      "speed_kmh": 53.337058177637836,
+      "target_speed_kmh": 53.337058177637836,
+      "autopilot_mode": "autopilot",
+      "primary_action": "maintain_speed",
+      "decision_command": "KEEP SPEED",
+      "decision_detail": "AI decision: maintain current speed",
+      "ai_messages": [
+        "AUTOPILOT ENGAGED \u2014 No human driver required",
+        "AI is fully controlling steering, throttle & braking",
+        "\u25b6 AI DECISION: KEEP SPEED \u2014 AI decision: maintain current speed",
+        "Neural Network Perception: 1 traffic light green, 1 vehicle",
+        "Lane detection: 4 lane markings tracked",
+        "AI KEEP SPEED at 57 km/h",
+        "AI lane keeping: centered \u2014 GO STRAIGHT",
+        "AI monitoring vehicle at 59m",
+        "GREEN LIGHT \u2014 AI DECISION: proceed / MORE SPEED if needed",
+        "Speed: 53 km/h \u2014 KEEP SPEED"
+      ],
+      "detected_objects": [
+        {
+          "label": "traffic_light_green",
+          "confidence": 0.98,
+          "bbox": [
+            0.72,
+            0.1,
+            0.82,
+            0.26
+          ],
+          "distance_m": 40.0
+        },
+        {
+          "label": "vehicle",
+          "confidence": 0.95,
+          "bbox": [
+            0.0,
+            0.35,
+            1.0,
+            1.35
+          ],
+          "distance_m": 59.0
+        }
+      ],
+      "lane_offset": -0.00019516003122569374,
+      "road_clear": true,
+      "human_required": false
+    }
+  ],
+  "summary": "AI drove autonomously for 100% of 360 frames. No human driver required. Technology: Tesla-style Vision Neural Network (camera-only perception), End-to-End Driving Policy \u2014 no human required.",
+  "technology_stack": [
+    "Tesla-style Vision Neural Network (camera-only perception)",
+    "BYD DiPilot Path Planning Module",
+    "Occupancy Network \u2014 3D scene understanding",
+    "Behavior Prediction \u2014 surrounding vehicle trajectories",
+    "End-to-End Driving Policy \u2014 no human required"
+  ]
+}

@@ -1,0 +1,55 @@
+# ChoiceSphere — Parallel Fork Decoding Configuration
+# Inspired by NVIDIA LocateAnything (CVPR 2026) but for temporal decision forks
+
+project:
+  name: ChoiceSphere
+  version: "0.1.0"
+  paradigm: Parallel Fork Decoding  # PFD — analogue spatial de PBD
+
+# Exotic model stack (non-standard VLM ensemble)
+# Set enable_ml_models: true + pip install -r requirements-ml.txt for full stack
+models:
+  enable_ml_models: false
+  # Primary: Molmo — Allen AI's exotic pixel-native multimodal model
+  primary_vlm: allenai/Molmo-7B-D-0924
+  # Secondary: Video-ChatGPT style temporal reasoning
+  temporal_encoder: OpenGVLab/InternVideo2-Stage2_1B
+  # Tertiary: SigLIP for cross-modal evidence grounding
+  evidence_grounding: google/siglip-so400m-patch14-384
+  # Audio branch for dialogue-driven choice detection
+  audio_encoder: openai/whisper-base
+  # Fallback when GPU unavailable
+  fallback_mode: heuristic
+
+inference:
+  # PFD modes — mirror LocateAnything Fast/Slow/Hybrid
+  decode_mode: hybrid  # fast | slow | hybrid
+  max_forks: 32
+  fork_atomic_dim: 128  # each decision fork = atomic unit (like box in PBD)
+  confidence_threshold: 0.50
+  parallel_batch_size: 8
+  # Temporal sampling
+  fps_sample: 2.0
+  window_seconds: 4.0
+  stride_seconds: 1.0
+  # Hybrid fallback: autoregressive when fork is ambiguous
+  ambiguity_threshold: 0.35
+
+analysis:
+  enable_counterfactual: true
+  enable_causal_graph: true
+  enable_ethical_scoring: true
+  choice_taxonomy:
+    - navigation      # go left / right
+    - interaction     # pick up / ignore
+    - dialogue        # accept / refuse
+    - moral           # help / abandon
+    - strategic       # attack / defend / flee
+    - aesthetic       # style / color / design
+    - economic        # buy / skip / invest
+
+output:
+  save_timeline: true
+  save_graph: true
+  save_report: true
+  viz_format: png

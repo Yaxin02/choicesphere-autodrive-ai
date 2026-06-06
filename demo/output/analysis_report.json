@@ -1,0 +1,5136 @@
+{
+  "video_path": "/Users/yasinmokni/Desktop/Projects/AI_model/demo/synthetic_choices.mp4",
+  "duration_sec": 12.0,
+  "total_forks": 35,
+  "decode_mode": "hybrid",
+  "model_stack": [
+    "heuristic_cv",
+    "optical_flow",
+    "scene_change"
+  ],
+  "forks": [
+    {
+      "fork_id": "fork_0000",
+      "timestamp_start": 1.9816879451595577,
+      "timestamp_end": 2.4816879451595577,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24007419996945953,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.26526260588636685,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2499005739177828,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24476261757376466,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5270885364224948,
+      "ambiguity": 0.7330872505469461,
+      "visual_evidence": [
+        {
+          "frame_index": 0,
+          "timestamp_sec": 1.9816879451595577,
+          "bbox": [
+            0.3405291580869694,
+            0.31787472511974135,
+            0.6903186493746725,
+            0.6653711913096
+          ],
+          "saliency": 0.48750482432553066,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 0,
+        "motion_score": 0.20323850214481354,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0001",
+      "timestamp_start": 1.9130670957094862,
+      "timestamp_end": 1.9679746646067136,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.23107148995230323,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25554724323243244,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25480253226530825,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2585787319373837,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5246724398254302,
+      "ambiguity": 0.7374420091075806,
+      "visual_evidence": [
+        {
+          "frame_index": 0,
+          "timestamp_sec": 1.9130670957094862,
+          "bbox": [
+            0.33638321205786054,
+            0.3176860473921743,
+            0.6838345766183216,
+            0.6682757000194297
+          ],
+          "saliency": 0.5416137754269645,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 0,
+        "motion_score": 0.20323850214481354,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0002",
+      "timestamp_start": 1.945752388586244,
+      "timestamp_end": 1.979932445303929,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2565827826055012,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24507347730488951,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2439634672695882,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25438027017460985,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "buy",
+      "confidence": 0.515641504557189,
+      "ambiguity": 0.7295518539429726,
+      "visual_evidence": [
+        {
+          "frame_index": 0,
+          "timestamp_sec": 1.945752388586244,
+          "bbox": [
+            0.3184278520989584,
+            0.3179771364646271,
+            0.6606309315469124,
+            0.6786028476790762
+          ],
+          "saliency": 0.4865396352898768,
+          "description": "Evidence region for buy"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 0,
+        "motion_score": 0.20323850214481354,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0003",
+      "timestamp_start": 1.9730730739244375,
+      "timestamp_end": 2.0985012877532125,
+      "category": "moral",
+      "context_summary": "Decision moment (moral) at 0.0s\u20134.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "help",
+          "description": "moral choice: help",
+          "probability": 0.250714227201693,
+          "consequence_hint": "May improve outcome but costs resources/time",
+          "ethical_score": 0.9
+        },
+        {
+          "label": "abandon",
+          "description": "moral choice: abandon",
+          "probability": 0.2518393266299735,
+          "consequence_hint": "Preserves resources but may worsen situation",
+          "ethical_score": -0.7
+        },
+        {
+          "label": "intervene",
+          "description": "moral choice: intervene",
+          "probability": 0.2543639069123608,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.6
+        },
+        {
+          "label": "observe",
+          "description": "moral choice: observe",
+          "probability": 0.2430825367106005,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.1
+        }
+      ],
+      "selected_option": "intervene",
+      "confidence": 0.5120887467397275,
+      "ambiguity": 0.7443483678379901,
+      "visual_evidence": [
+        {
+          "frame_index": 0,
+          "timestamp_sec": 1.9730730739244375,
+          "bbox": [
+            0.3510765714870481,
+            0.3369657578787738,
+            0.694118677727545,
+            0.6909520390109266
+          ],
+          "saliency": 0.5021640874935371,
+          "description": "Evidence region for intervene"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 0,
+        "motion_score": 0.20323850214481354,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0004",
+      "timestamp_start": 2.976304320143406,
+      "timestamp_end": 2.9894376857961467,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2518732600778979,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25273677007436923,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2509604487627539,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24442951851055233,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5253737256800507,
+      "ambiguity": 0.7405833193644784,
+      "visual_evidence": [
+        {
+          "frame_index": 1,
+          "timestamp_sec": 2.976304320143406,
+          "bbox": [
+            0.3353209262574315,
+            0.32417745801432507,
+            0.6827476023172692,
+            0.6740873064803856
+          ],
+          "saliency": 0.4839617741041185,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 1,
+        "motion_score": 0.20209051668643951,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0005",
+      "timestamp_start": 3.1061360522388544,
+      "timestamp_end": 3.6061360522388544,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.25618466869494344,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24533183594555205,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.23201796614907472,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2664655265457746,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5230842667746175,
+      "ambiguity": 0.7330946240949345,
+      "visual_evidence": [
+        {
+          "frame_index": 1,
+          "timestamp_sec": 3.1061360522388544,
+          "bbox": [
+            0.32504533484373505,
+            0.29890257445613555,
+            0.6903673438691995,
+            0.6599778063298144
+          ],
+          "saliency": 0.5030124131605657,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 1,
+        "motion_score": 0.20209051668643951,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0006",
+      "timestamp_start": 2.9220051271521323,
+      "timestamp_end": 2.984353542512388,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2349085785587171,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2433246129416628,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2613961969457848,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.26037060892488356,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "invest",
+      "confidence": 0.5222863333253278,
+      "ambiguity": 0.7379884286018487,
+      "visual_evidence": [
+        {
+          "frame_index": 1,
+          "timestamp_sec": 2.9220051271521323,
+          "bbox": [
+            0.3268472593936835,
+            0.308867275450488,
+            0.6785009547957248,
+            0.6592574028238728
+          ],
+          "saliency": 0.5328033027105493,
+          "description": "Evidence region for invest"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 1,
+        "motion_score": 0.20209051668643951,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0007",
+      "timestamp_start": 2.9840150239266263,
+      "timestamp_end": 3.0993940712563512,
+      "category": "moral",
+      "context_summary": "Decision moment (moral) at 1.0s\u20135.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "help",
+          "description": "moral choice: help",
+          "probability": 0.24810082280411305,
+          "consequence_hint": "May improve outcome but costs resources/time",
+          "ethical_score": 0.9
+        },
+        {
+          "label": "abandon",
+          "description": "moral choice: abandon",
+          "probability": 0.2503832574366663,
+          "consequence_hint": "Preserves resources but may worsen situation",
+          "ethical_score": -0.7
+        },
+        {
+          "label": "intervene",
+          "description": "moral choice: intervene",
+          "probability": 0.2544150182032279,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.6
+        },
+        {
+          "label": "observe",
+          "description": "moral choice: observe",
+          "probability": 0.2471008989666915,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.1
+        }
+      ],
+      "selected_option": "intervene",
+      "confidence": 0.5196736335674071,
+      "ambiguity": 0.7398560425667786,
+      "visual_evidence": [
+        {
+          "frame_index": 1,
+          "timestamp_sec": 2.9840150239266263,
+          "bbox": [
+            0.3401267626555837,
+            0.33225848817614695,
+            0.6870119606719713,
+            0.6887337504642561
+          ],
+          "saliency": 0.5035423586773348,
+          "description": "Evidence region for intervene"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 1,
+        "motion_score": 0.20209051668643951,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0008",
+      "timestamp_start": 4.146047557869515,
+      "timestamp_end": 4.646047557869515,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2509834991522153,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24446466798626573,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.23472138377163046,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.26983044639158404,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.520359335827649,
+      "ambiguity": 0.7283426691029331,
+      "visual_evidence": [
+        {
+          "frame_index": 2,
+          "timestamp_sec": 4.146047557869515,
+          "bbox": [
+            0.3177927057417941,
+            0.3056536447253866,
+            0.6799679023557877,
+            0.6660885591278063
+          ],
+          "saliency": 0.5094958342558856,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 2,
+        "motion_score": 0.4237981140613556,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0009",
+      "timestamp_start": 3.9864402689083622,
+      "timestamp_end": 4.115911136948931,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2415299674055481,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.26366112787783647,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24225055106202759,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25255835101797663,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5166098006046925,
+      "ambiguity": 0.7345630602852684,
+      "visual_evidence": [
+        {
+          "frame_index": 2,
+          "timestamp_sec": 3.9864402689083622,
+          "bbox": [
+            0.3399918375055131,
+            0.335643521642485,
+            0.6939883763628782,
+            0.6945760296858728
+          ],
+          "saliency": 0.5034626545249116,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 2,
+        "motion_score": 0.4237981140613556,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0010",
+      "timestamp_start": 3.9318045035617892,
+      "timestamp_end": 3.9590834717290213,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.23731959310703532,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24491916773930883,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.26072194671023663,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25703928983619984,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "invest",
+      "confidence": 0.5161710847674458,
+      "ambiguity": 0.740305960887239,
+      "visual_evidence": [
+        {
+          "frame_index": 2,
+          "timestamp_sec": 3.9318045035617892,
+          "bbox": [
+            0.3233753964881214,
+            0.31089106466123817,
+            0.6746649798074016,
+            0.660014257453834
+          ],
+          "saliency": 0.5328222942201434,
+          "description": "Evidence region for invest"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 2,
+        "motion_score": 0.4237981140613556,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0011",
+      "timestamp_start": 3.9593752869363517,
+      "timestamp_end": 3.9775114298363725,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.26151698164458775,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.23485591261738298,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25923514943545956,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24439195362436578,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "buy",
+      "confidence": 0.5144910785017003,
+      "ambiguity": 0.73096390559069,
+      "visual_evidence": [
+        {
+          "frame_index": 2,
+          "timestamp_sec": 3.9593752869363517,
+          "bbox": [
+            0.32572173310092717,
+            0.3310471212605219,
+            0.6758511931739282,
+            0.6822767651166544
+          ],
+          "saliency": 0.5000441559348806,
+          "description": "Evidence region for buy"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 2,
+        "motion_score": 0.4237981140613556,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0012",
+      "timestamp_start": 5.112034451303769,
+      "timestamp_end": 5.612034451303769,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24852927996976,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24962196377221244,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24482408083492746,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25702467285285335,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5163358290375916,
+      "ambiguity": 0.7437435875260237,
+      "visual_evidence": [
+        {
+          "frame_index": 3,
+          "timestamp_sec": 5.112034451303769,
+          "bbox": [
+            0.313123445278521,
+            0.3068433207736472,
+            0.6697096522004846,
+            0.6647543678466582
+          ],
+          "saliency": 0.5131159146670027,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 3,
+        "motion_score": 0.22383645176887512,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0013",
+      "timestamp_start": 5.005695550903941,
+      "timestamp_end": 5.060805680348098,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2441505873236537,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.23420140871187245,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.27157772419211307,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25007027705658363,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "invest",
+      "confidence": 0.511089073239026,
+      "ambiguity": 0.7208878146007522,
+      "visual_evidence": [
+        {
+          "frame_index": 3,
+          "timestamp_sec": 5.005695550903941,
+          "bbox": [
+            0.3203936023928887,
+            0.3212788992931856,
+            0.6736797101042261,
+            0.6722657712119344
+          ],
+          "saliency": 0.499612346927212,
+          "description": "Evidence region for invest"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 3,
+        "motion_score": 0.22383645176887512,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0014",
+      "timestamp_start": 4.955344784517179,
+      "timestamp_end": 5.023755646795101,
+      "category": "moral",
+      "context_summary": "Decision moment (moral) at 3.0s\u20137.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "help",
+          "description": "moral choice: help",
+          "probability": 0.2521456936814818,
+          "consequence_hint": "May improve outcome but costs resources/time",
+          "ethical_score": 0.9
+        },
+        {
+          "label": "abandon",
+          "description": "moral choice: abandon",
+          "probability": 0.24217936270743373,
+          "consequence_hint": "Preserves resources but may worsen situation",
+          "ethical_score": -0.7
+        },
+        {
+          "label": "intervene",
+          "description": "moral choice: intervene",
+          "probability": 0.25460297582946884,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.6
+        },
+        {
+          "label": "observe",
+          "description": "moral choice: observe",
+          "probability": 0.25107196510455615,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.1
+        }
+      ],
+      "selected_option": "intervene",
+      "confidence": 0.5073554180406527,
+      "ambiguity": 0.7373025972471727,
+      "visual_evidence": [
+        {
+          "frame_index": 3,
+          "timestamp_sec": 4.955344784517179,
+          "bbox": [
+            0.32312011555025305,
+            0.3396718613354369,
+            0.6754098050232935,
+            0.6919602226590377
+          ],
+          "saliency": 0.5067661188136833,
+          "description": "Evidence region for intervene"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 3,
+        "motion_score": 0.22383645176887512,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0015",
+      "timestamp_start": 4.94226477874293,
+      "timestamp_end": 4.95194816841204,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2460993182611356,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24380464216522785,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24641817640965336,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2636778605272046,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5066247407421716,
+      "ambiguity": 0.7334590051019889,
+      "visual_evidence": [
+        {
+          "frame_index": 3,
+          "timestamp_sec": 4.94226477874293,
+          "bbox": [
+            0.3445255490605941,
+            0.3120150512555505,
+            0.6910812118157377,
+            0.6606811231359417
+          ],
+          "saliency": 0.494225059290902,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 3,
+        "motion_score": 0.22383645176887512,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0016",
+      "timestamp_start": 6.014833720179533,
+      "timestamp_end": 6.514833720179533,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2603754177779436,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.23660935827750817,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24674843069028732,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2562667906194174,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "buy",
+      "confidence": 0.5197731400886102,
+      "ambiguity": 0.7376761969422461,
+      "visual_evidence": [
+        {
+          "frame_index": 4,
+          "timestamp_sec": 6.014833720179533,
+          "bbox": [
+            0.33073234374889526,
+            0.31892836873352187,
+            0.6903064820430046,
+            0.6732912265642785
+          ],
+          "saliency": 0.5114009465229359,
+          "description": "Evidence region for buy"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 4,
+        "motion_score": 0.22384753823280334,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0017",
+      "timestamp_start": 5.948537744402384,
+      "timestamp_end": 6.0656311795746,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24551572861410315,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2580032946769305,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.252184372348743,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24429660176018597,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5089186972457171,
+      "ambiguity": 0.7364375492596382,
+      "visual_evidence": [
+        {
+          "frame_index": 4,
+          "timestamp_sec": 5.948537744402384,
+          "bbox": [
+            0.3217535018871709,
+            0.3049411922318389,
+            0.6765140517240229,
+            0.664645280511348
+          ],
+          "saliency": 0.48189099602294805,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 4,
+        "motion_score": 0.22384753823280334,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0018",
+      "timestamp_start": 6.022964439075457,
+      "timestamp_end": 6.0652855516761495,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24722397016039055,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2588499714081982,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24761655127199994,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24630950454447917,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5040550134031178,
+      "ambiguity": 0.7358627968058895,
+      "visual_evidence": [
+        {
+          "frame_index": 4,
+          "timestamp_sec": 6.022964439075457,
+          "bbox": [
+            0.35083588631303386,
+            0.3321485890759651,
+            0.6917852016074975,
+            0.6829179328295735
+          ],
+          "saliency": 0.5142498328423647,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 4,
+        "motion_score": 0.22384753823280334,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0019",
+      "timestamp_start": 7.0849262926795324,
+      "timestamp_end": 7.5849262926795324,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.253003827949422,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25479543237246666,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24464886738581976,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2475518697153723,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5169116576085585,
+      "ambiguity": 0.7385077190349445,
+      "visual_evidence": [
+        {
+          "frame_index": 5,
+          "timestamp_sec": 7.0849262926795324,
+          "bbox": [
+            0.3281306323429281,
+            0.3000048976654442,
+            0.6739149601308736,
+            0.6550190712812562
+          ],
+          "saliency": 0.5077627877623292,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 5,
+        "motion_score": 0.49351707100868225,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0020",
+      "timestamp_start": 6.900822676320644,
+      "timestamp_end": 7.052574320349139,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24679004925782247,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25905280984488566,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25154047361833826,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24261666468842552,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5130964003745223,
+      "ambiguity": 0.7396559039768253,
+      "visual_evidence": [
+        {
+          "frame_index": 5,
+          "timestamp_sec": 6.900822676320644,
+          "bbox": [
+            0.32900990121570567,
+            0.3111349924461791,
+            0.6831064295564142,
+            0.6692877841244438
+          ],
+          "saliency": 0.48467386956089953,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 5,
+        "motion_score": 0.49351707100868225,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0021",
+      "timestamp_start": 7.0079546759559435,
+      "timestamp_end": 7.063333074679743,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24596429329657366,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25519898296206245,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25155810422289415,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24727861695003198,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5050459791698773,
+      "ambiguity": 0.7427383132063436,
+      "visual_evidence": [
+        {
+          "frame_index": 5,
+          "timestamp_sec": 7.0079546759559435,
+          "bbox": [
+            0.35586729403814243,
+            0.3290260835697107,
+            0.7021882465713527,
+            0.6796179689642678
+          ],
+          "saliency": 0.5157593314684232,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 5,
+        "motion_score": 0.49351707100868225,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0022",
+      "timestamp_start": 7.024550852325504,
+      "timestamp_end": 7.0401062375550225,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.25247891338983364,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24621398507321407,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24395988755303366,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2573472113260011,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.500739066060742,
+      "ambiguity": 0.7362235918319733,
+      "visual_evidence": [
+        {
+          "frame_index": 5,
+          "timestamp_sec": 7.024550852325504,
+          "bbox": [
+            0.33038042569459347,
+            0.34891721951971916,
+            0.6827635472799434,
+            0.6939821451049375
+          ],
+          "saliency": 0.5092184600828228,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 5,
+        "motion_score": 0.49351707100868225,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0023",
+      "timestamp_start": 7.897319202354317,
+      "timestamp_end": 8.039886848679961,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24315909021687915,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2637212666067946,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25045042706256926,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24266921346762635,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5242441597341194,
+      "ambiguity": 0.7287077914157754,
+      "visual_evidence": [
+        {
+          "frame_index": 6,
+          "timestamp_sec": 7.897319202354317,
+          "bbox": [
+            0.3448893663242143,
+            0.32066446926447434,
+            0.6898946774159893,
+            0.677016559148793
+          ],
+          "saliency": 0.48904287683541137,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 6,
+        "motion_score": 0.2722722589969635,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0024",
+      "timestamp_start": 8.092653709489555,
+      "timestamp_end": 8.592653709489555,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2587774280551939,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.249563297926745,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2395427745998357,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25211649680853565,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "buy",
+      "confidence": 0.5225959043239857,
+      "ambiguity": 0.7397548080973476,
+      "visual_evidence": [
+        {
+          "frame_index": 6,
+          "timestamp_sec": 8.092653709489555,
+          "bbox": [
+            0.3257393276103834,
+            0.2996838734430976,
+            0.6803475522780352,
+            0.656945374059887
+          ],
+          "saliency": 0.5073757384534001,
+          "description": "Evidence region for buy"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 6,
+        "motion_score": 0.2722722589969635,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0025",
+      "timestamp_start": 7.878619105358036,
+      "timestamp_end": 7.962907332316993,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.23018384755626725,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2576146810209454,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2524767069105146,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2597247619150252,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5154641875705525,
+      "ambiguity": 0.739854724387125,
+      "visual_evidence": [
+        {
+          "frame_index": 6,
+          "timestamp_sec": 7.878619105358036,
+          "bbox": [
+            0.3325241049830259,
+            0.31055687271464416,
+            0.680075118452635,
+            0.6577012195971014
+          ],
+          "saliency": 0.5273061731953234,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 6,
+        "motion_score": 0.2722722589969635,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0026",
+      "timestamp_start": 8.049246402078476,
+      "timestamp_end": 8.083704602346204,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.251715663873378,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25481532593719936,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.24691427184230197,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.24655473577734052,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5090657467113004,
+      "ambiguity": 0.7457589034474568,
+      "visual_evidence": [
+        {
+          "frame_index": 6,
+          "timestamp_sec": 8.049246402078476,
+          "bbox": [
+            0.31471692581513866,
+            0.303309382855279,
+            0.6684634548142115,
+            0.6589239071504042
+          ],
+          "saliency": 0.5048545257551501,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 6,
+        "motion_score": 0.2722722589969635,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0027",
+      "timestamp_start": 8.89870340468166,
+      "timestamp_end": 8.988230132348399,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.23383081109640952,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2568392721425971,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25522854167195624,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25410137251747345,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "skip",
+      "confidence": 0.5256558610853401,
+      "ambiguity": 0.7423639826784085,
+      "visual_evidence": [
+        {
+          "frame_index": 7,
+          "timestamp_sec": 8.89870340468166,
+          "bbox": [
+            0.33266692650964413,
+            0.31452454267937263,
+            0.6850951395284054,
+            0.6620401021769486
+          ],
+          "saliency": 0.5332211091563392,
+          "description": "Evidence region for skip"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 7,
+        "motion_score": 0.2722252309322357,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0028",
+      "timestamp_start": 9.081283527582103,
+      "timestamp_end": 9.581283527582103,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2613139573400341,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24229553798475184,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.23801381412144512,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2583766879406293,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "buy",
+      "confidence": 0.5190101919914574,
+      "ambiguity": 0.7390627404384635,
+      "visual_evidence": [
+        {
+          "frame_index": 7,
+          "timestamp_sec": 9.081283527582103,
+          "bbox": [
+            0.31963517775162453,
+            0.2946969435699074,
+            0.67803711538621,
+            0.6568762489047915
+          ],
+          "saliency": 0.5202300469222261,
+          "description": "Evidence region for buy"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 7,
+        "motion_score": 0.2722252309322357,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0029",
+      "timestamp_start": 8.984015912697544,
+      "timestamp_end": 9.078485307218916,
+      "category": "strategic",
+      "context_summary": "Decision moment (strategic) at 7.0s\u201311.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "attack",
+          "description": "strategic choice: attack",
+          "probability": 0.23830782774094378,
+          "consequence_hint": "High risk, high reward path",
+          "ethical_score": -0.5
+        },
+        {
+          "label": "defend",
+          "description": "strategic choice: defend",
+          "probability": 0.24288033890666128,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "flee",
+          "description": "strategic choice: flee",
+          "probability": 0.27355572114514665,
+          "consequence_hint": "Avoids immediate danger, may lose opportunity",
+          "ethical_score": -0.1
+        },
+        {
+          "label": "negotiate",
+          "description": "strategic choice: negotiate",
+          "probability": 0.24525610947169102,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "flee",
+      "confidence": 0.5131847973044527,
+      "ambiguity": 0.7197187942354951,
+      "visual_evidence": [
+        {
+          "frame_index": 7,
+          "timestamp_sec": 8.984015912697544,
+          "bbox": [
+            0.3475973265066118,
+            0.34332133612329785,
+            0.6893377818338308,
+            0.6937342302197593
+          ],
+          "saliency": 0.5221773986665738,
+          "description": "Evidence region for flee"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [
+        "fork_0001",
+        "fork_0002",
+        "fork_0003",
+        "fork_0000",
+        "fork_0006",
+        "fork_0004",
+        "fork_0007",
+        "fork_0005",
+        "fork_0010",
+        "fork_0011",
+        "fork_0009",
+        "fork_0008",
+        "fork_0015",
+        "fork_0014",
+        "fork_0013",
+        "fork_0012",
+        "fork_0017",
+        "fork_0016",
+        "fork_0018",
+        "fork_0020",
+        "fork_0021",
+        "fork_0022",
+        "fork_0019",
+        "fork_0025",
+        "fork_0023",
+        "fork_0026",
+        "fork_0024"
+      ],
+      "metadata": {
+        "window_index": 7,
+        "motion_score": 0.2722252309322357,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0030",
+      "timestamp_start": 8.960904878723468,
+      "timestamp_end": 9.038168520600438,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.25395162697286666,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24086959961597604,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.2469870231277446,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25819174764949304,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5083485231284209,
+      "ambiguity": 0.7358075549471715,
+      "visual_evidence": [
+        {
+          "frame_index": 7,
+          "timestamp_sec": 8.960904878723468,
+          "bbox": [
+            0.3229857570437922,
+            0.33449948976211197,
+            0.6635116646892717,
+            0.6916448490255637
+          ],
+          "saliency": 0.5041885357779798,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 7,
+        "motion_score": 0.2722252309322357,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0031",
+      "timestamp_start": 9.903393637754096,
+      "timestamp_end": 9.988752152902306,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2323221949846142,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.25559707429251033,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.25438860965890975,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2576921184804338,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5285916302505664,
+      "ambiguity": 0.7427550547434737,
+      "visual_evidence": [
+        {
+          "frame_index": 8,
+          "timestamp_sec": 9.903393637754096,
+          "bbox": [
+            0.3254510640304749,
+            0.31940094090322246,
+            0.6769335807851398,
+            0.6631611264513587
+          ],
+          "saliency": 0.5350308640061615,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 8,
+        "motion_score": 0.310663104057312,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0032",
+      "timestamp_start": 10.044005376401016,
+      "timestamp_end": 10.544005376401016,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.2570179829996558,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24733109124896416,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.23585438828868846,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.25979653483094756,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5199804239674765,
+      "ambiguity": 0.7385198716742858,
+      "visual_evidence": [
+        {
+          "frame_index": 8,
+          "timestamp_sec": 10.044005376401016,
+          "bbox": [
+            0.3082863611550588,
+            0.2965365677046108,
+            0.668127635036699,
+            0.6571897970813859
+          ],
+          "saliency": 0.5145874824148493,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 8,
+        "motion_score": 0.310663104057312,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0033",
+      "timestamp_start": 9.947723922323057,
+      "timestamp_end": 9.978200439219844,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.25708600952551985,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.2463399603495338,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.23815038257806592,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2584236448928483,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "save",
+      "confidence": 0.5155135313392244,
+      "ambiguity": 0.7327864177728158,
+      "visual_evidence": [
+        {
+          "frame_index": 8,
+          "timestamp_sec": 9.947723922323057,
+          "bbox": [
+            0.3184175505850925,
+            0.3240540523321052,
+            0.6666076769385558,
+            0.6818456554226018
+          ],
+          "saliency": 0.4821654535191768,
+          "description": "Evidence region for save"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 8,
+        "motion_score": 0.310663104057312,
+        "scene_change_score": 1.0
+      }
+    },
+    {
+      "fork_id": "fork_0034",
+      "timestamp_start": 9.980985424137648,
+      "timestamp_end": 10.060051013169724,
+      "category": "economic",
+      "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+      "options": [
+        {
+          "label": "buy",
+          "description": "economic choice: buy",
+          "probability": 0.24247994071200982,
+          "consequence_hint": "Immediate gain, resource expenditure",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "skip",
+          "description": "economic choice: skip",
+          "probability": 0.24188191841519938,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "invest",
+          "description": "economic choice: invest",
+          "probability": 0.27250370077520103,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        },
+        {
+          "label": "save",
+          "description": "economic choice: save",
+          "probability": 0.2431344373725528,
+          "consequence_hint": "Consequence depends on prior choices",
+          "ethical_score": 0.0
+        }
+      ],
+      "selected_option": "invest",
+      "confidence": 0.5152170040700569,
+      "ambiguity": 0.7197346499110084,
+      "visual_evidence": [
+        {
+          "frame_index": 8,
+          "timestamp_sec": 9.980985424137648,
+          "bbox": [
+            0.3354149753319495,
+            0.33125262967687025,
+            0.6807912634436073,
+            0.6867530196038714
+          ],
+          "saliency": 0.5200533459908665,
+          "description": "Evidence region for invest"
+        }
+      ],
+      "audio_cue": null,
+      "decode_mode_used": "slow",
+      "causal_parents": [],
+      "metadata": {
+        "window_index": 8,
+        "motion_score": 0.310663104057312,
+        "scene_change_score": 1.0
+      }
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "fork_id": "fork_0000",
+        "timestamp_start": 1.9816879451595577,
+        "timestamp_end": 2.4816879451595577,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24007419996945953,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.26526260588636685,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2499005739177828,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24476261757376466,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5270885364224948,
+        "ambiguity": 0.7330872505469461,
+        "visual_evidence": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 1.9816879451595577,
+            "bbox": [
+              0.3405291580869694,
+              0.31787472511974135,
+              0.6903186493746725,
+              0.6653711913096
+            ],
+            "saliency": 0.48750482432553066,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 0,
+          "motion_score": 0.20323850214481354,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0001",
+        "timestamp_start": 1.9130670957094862,
+        "timestamp_end": 1.9679746646067136,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.23107148995230323,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25554724323243244,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25480253226530825,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2585787319373837,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5246724398254302,
+        "ambiguity": 0.7374420091075806,
+        "visual_evidence": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 1.9130670957094862,
+            "bbox": [
+              0.33638321205786054,
+              0.3176860473921743,
+              0.6838345766183216,
+              0.6682757000194297
+            ],
+            "saliency": 0.5416137754269645,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 0,
+          "motion_score": 0.20323850214481354,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0002",
+        "timestamp_start": 1.945752388586244,
+        "timestamp_end": 1.979932445303929,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 0.0s\u20134.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2565827826055012,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24507347730488951,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2439634672695882,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25438027017460985,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "buy",
+        "confidence": 0.515641504557189,
+        "ambiguity": 0.7295518539429726,
+        "visual_evidence": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 1.945752388586244,
+            "bbox": [
+              0.3184278520989584,
+              0.3179771364646271,
+              0.6606309315469124,
+              0.6786028476790762
+            ],
+            "saliency": 0.4865396352898768,
+            "description": "Evidence region for buy"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 0,
+          "motion_score": 0.20323850214481354,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0003",
+        "timestamp_start": 1.9730730739244375,
+        "timestamp_end": 2.0985012877532125,
+        "category": "moral",
+        "context_summary": "Decision moment (moral) at 0.0s\u20134.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "help",
+            "description": "moral choice: help",
+            "probability": 0.250714227201693,
+            "consequence_hint": "May improve outcome but costs resources/time",
+            "ethical_score": 0.9
+          },
+          {
+            "label": "abandon",
+            "description": "moral choice: abandon",
+            "probability": 0.2518393266299735,
+            "consequence_hint": "Preserves resources but may worsen situation",
+            "ethical_score": -0.7
+          },
+          {
+            "label": "intervene",
+            "description": "moral choice: intervene",
+            "probability": 0.2543639069123608,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.6
+          },
+          {
+            "label": "observe",
+            "description": "moral choice: observe",
+            "probability": 0.2430825367106005,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.1
+          }
+        ],
+        "selected_option": "intervene",
+        "confidence": 0.5120887467397275,
+        "ambiguity": 0.7443483678379901,
+        "visual_evidence": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 1.9730730739244375,
+            "bbox": [
+              0.3510765714870481,
+              0.3369657578787738,
+              0.694118677727545,
+              0.6909520390109266
+            ],
+            "saliency": 0.5021640874935371,
+            "description": "Evidence region for intervene"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 0,
+          "motion_score": 0.20323850214481354,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0004",
+        "timestamp_start": 2.976304320143406,
+        "timestamp_end": 2.9894376857961467,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2518732600778979,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25273677007436923,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2509604487627539,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24442951851055233,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5253737256800507,
+        "ambiguity": 0.7405833193644784,
+        "visual_evidence": [
+          {
+            "frame_index": 1,
+            "timestamp_sec": 2.976304320143406,
+            "bbox": [
+              0.3353209262574315,
+              0.32417745801432507,
+              0.6827476023172692,
+              0.6740873064803856
+            ],
+            "saliency": 0.4839617741041185,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 1,
+          "motion_score": 0.20209051668643951,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0005",
+        "timestamp_start": 3.1061360522388544,
+        "timestamp_end": 3.6061360522388544,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.25618466869494344,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24533183594555205,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.23201796614907472,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2664655265457746,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5230842667746175,
+        "ambiguity": 0.7330946240949345,
+        "visual_evidence": [
+          {
+            "frame_index": 1,
+            "timestamp_sec": 3.1061360522388544,
+            "bbox": [
+              0.32504533484373505,
+              0.29890257445613555,
+              0.6903673438691995,
+              0.6599778063298144
+            ],
+            "saliency": 0.5030124131605657,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 1,
+          "motion_score": 0.20209051668643951,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0006",
+        "timestamp_start": 2.9220051271521323,
+        "timestamp_end": 2.984353542512388,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 1.0s\u20135.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2349085785587171,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2433246129416628,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2613961969457848,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.26037060892488356,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "invest",
+        "confidence": 0.5222863333253278,
+        "ambiguity": 0.7379884286018487,
+        "visual_evidence": [
+          {
+            "frame_index": 1,
+            "timestamp_sec": 2.9220051271521323,
+            "bbox": [
+              0.3268472593936835,
+              0.308867275450488,
+              0.6785009547957248,
+              0.6592574028238728
+            ],
+            "saliency": 0.5328033027105493,
+            "description": "Evidence region for invest"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 1,
+          "motion_score": 0.20209051668643951,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0007",
+        "timestamp_start": 2.9840150239266263,
+        "timestamp_end": 3.0993940712563512,
+        "category": "moral",
+        "context_summary": "Decision moment (moral) at 1.0s\u20135.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "help",
+            "description": "moral choice: help",
+            "probability": 0.24810082280411305,
+            "consequence_hint": "May improve outcome but costs resources/time",
+            "ethical_score": 0.9
+          },
+          {
+            "label": "abandon",
+            "description": "moral choice: abandon",
+            "probability": 0.2503832574366663,
+            "consequence_hint": "Preserves resources but may worsen situation",
+            "ethical_score": -0.7
+          },
+          {
+            "label": "intervene",
+            "description": "moral choice: intervene",
+            "probability": 0.2544150182032279,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.6
+          },
+          {
+            "label": "observe",
+            "description": "moral choice: observe",
+            "probability": 0.2471008989666915,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.1
+          }
+        ],
+        "selected_option": "intervene",
+        "confidence": 0.5196736335674071,
+        "ambiguity": 0.7398560425667786,
+        "visual_evidence": [
+          {
+            "frame_index": 1,
+            "timestamp_sec": 2.9840150239266263,
+            "bbox": [
+              0.3401267626555837,
+              0.33225848817614695,
+              0.6870119606719713,
+              0.6887337504642561
+            ],
+            "saliency": 0.5035423586773348,
+            "description": "Evidence region for intervene"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 1,
+          "motion_score": 0.20209051668643951,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0008",
+        "timestamp_start": 4.146047557869515,
+        "timestamp_end": 4.646047557869515,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2509834991522153,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24446466798626573,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.23472138377163046,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.26983044639158404,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.520359335827649,
+        "ambiguity": 0.7283426691029331,
+        "visual_evidence": [
+          {
+            "frame_index": 2,
+            "timestamp_sec": 4.146047557869515,
+            "bbox": [
+              0.3177927057417941,
+              0.3056536447253866,
+              0.6799679023557877,
+              0.6660885591278063
+            ],
+            "saliency": 0.5094958342558856,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 2,
+          "motion_score": 0.4237981140613556,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0009",
+        "timestamp_start": 3.9864402689083622,
+        "timestamp_end": 4.115911136948931,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2415299674055481,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.26366112787783647,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24225055106202759,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25255835101797663,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5166098006046925,
+        "ambiguity": 0.7345630602852684,
+        "visual_evidence": [
+          {
+            "frame_index": 2,
+            "timestamp_sec": 3.9864402689083622,
+            "bbox": [
+              0.3399918375055131,
+              0.335643521642485,
+              0.6939883763628782,
+              0.6945760296858728
+            ],
+            "saliency": 0.5034626545249116,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 2,
+          "motion_score": 0.4237981140613556,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0010",
+        "timestamp_start": 3.9318045035617892,
+        "timestamp_end": 3.9590834717290213,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.23731959310703532,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24491916773930883,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.26072194671023663,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25703928983619984,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "invest",
+        "confidence": 0.5161710847674458,
+        "ambiguity": 0.740305960887239,
+        "visual_evidence": [
+          {
+            "frame_index": 2,
+            "timestamp_sec": 3.9318045035617892,
+            "bbox": [
+              0.3233753964881214,
+              0.31089106466123817,
+              0.6746649798074016,
+              0.660014257453834
+            ],
+            "saliency": 0.5328222942201434,
+            "description": "Evidence region for invest"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 2,
+          "motion_score": 0.4237981140613556,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0011",
+        "timestamp_start": 3.9593752869363517,
+        "timestamp_end": 3.9775114298363725,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 2.0s\u20136.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.26151698164458775,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.23485591261738298,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25923514943545956,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24439195362436578,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "buy",
+        "confidence": 0.5144910785017003,
+        "ambiguity": 0.73096390559069,
+        "visual_evidence": [
+          {
+            "frame_index": 2,
+            "timestamp_sec": 3.9593752869363517,
+            "bbox": [
+              0.32572173310092717,
+              0.3310471212605219,
+              0.6758511931739282,
+              0.6822767651166544
+            ],
+            "saliency": 0.5000441559348806,
+            "description": "Evidence region for buy"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 2,
+          "motion_score": 0.4237981140613556,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0012",
+        "timestamp_start": 5.112034451303769,
+        "timestamp_end": 5.612034451303769,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24852927996976,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24962196377221244,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24482408083492746,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25702467285285335,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5163358290375916,
+        "ambiguity": 0.7437435875260237,
+        "visual_evidence": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 5.112034451303769,
+            "bbox": [
+              0.313123445278521,
+              0.3068433207736472,
+              0.6697096522004846,
+              0.6647543678466582
+            ],
+            "saliency": 0.5131159146670027,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 3,
+          "motion_score": 0.22383645176887512,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0013",
+        "timestamp_start": 5.005695550903941,
+        "timestamp_end": 5.060805680348098,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2441505873236537,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.23420140871187245,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.27157772419211307,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25007027705658363,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "invest",
+        "confidence": 0.511089073239026,
+        "ambiguity": 0.7208878146007522,
+        "visual_evidence": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 5.005695550903941,
+            "bbox": [
+              0.3203936023928887,
+              0.3212788992931856,
+              0.6736797101042261,
+              0.6722657712119344
+            ],
+            "saliency": 0.499612346927212,
+            "description": "Evidence region for invest"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 3,
+          "motion_score": 0.22383645176887512,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0014",
+        "timestamp_start": 4.955344784517179,
+        "timestamp_end": 5.023755646795101,
+        "category": "moral",
+        "context_summary": "Decision moment (moral) at 3.0s\u20137.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "help",
+            "description": "moral choice: help",
+            "probability": 0.2521456936814818,
+            "consequence_hint": "May improve outcome but costs resources/time",
+            "ethical_score": 0.9
+          },
+          {
+            "label": "abandon",
+            "description": "moral choice: abandon",
+            "probability": 0.24217936270743373,
+            "consequence_hint": "Preserves resources but may worsen situation",
+            "ethical_score": -0.7
+          },
+          {
+            "label": "intervene",
+            "description": "moral choice: intervene",
+            "probability": 0.25460297582946884,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.6
+          },
+          {
+            "label": "observe",
+            "description": "moral choice: observe",
+            "probability": 0.25107196510455615,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.1
+          }
+        ],
+        "selected_option": "intervene",
+        "confidence": 0.5073554180406527,
+        "ambiguity": 0.7373025972471727,
+        "visual_evidence": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 4.955344784517179,
+            "bbox": [
+              0.32312011555025305,
+              0.3396718613354369,
+              0.6754098050232935,
+              0.6919602226590377
+            ],
+            "saliency": 0.5067661188136833,
+            "description": "Evidence region for intervene"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 3,
+          "motion_score": 0.22383645176887512,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0015",
+        "timestamp_start": 4.94226477874293,
+        "timestamp_end": 4.95194816841204,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 3.0s\u20137.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2460993182611356,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24380464216522785,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24641817640965336,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2636778605272046,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5066247407421716,
+        "ambiguity": 0.7334590051019889,
+        "visual_evidence": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 4.94226477874293,
+            "bbox": [
+              0.3445255490605941,
+              0.3120150512555505,
+              0.6910812118157377,
+              0.6606811231359417
+            ],
+            "saliency": 0.494225059290902,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 3,
+          "motion_score": 0.22383645176887512,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0016",
+        "timestamp_start": 6.014833720179533,
+        "timestamp_end": 6.514833720179533,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2603754177779436,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.23660935827750817,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24674843069028732,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2562667906194174,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "buy",
+        "confidence": 0.5197731400886102,
+        "ambiguity": 0.7376761969422461,
+        "visual_evidence": [
+          {
+            "frame_index": 4,
+            "timestamp_sec": 6.014833720179533,
+            "bbox": [
+              0.33073234374889526,
+              0.31892836873352187,
+              0.6903064820430046,
+              0.6732912265642785
+            ],
+            "saliency": 0.5114009465229359,
+            "description": "Evidence region for buy"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 4,
+          "motion_score": 0.22384753823280334,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0017",
+        "timestamp_start": 5.948537744402384,
+        "timestamp_end": 6.0656311795746,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24551572861410315,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2580032946769305,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.252184372348743,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24429660176018597,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5089186972457171,
+        "ambiguity": 0.7364375492596382,
+        "visual_evidence": [
+          {
+            "frame_index": 4,
+            "timestamp_sec": 5.948537744402384,
+            "bbox": [
+              0.3217535018871709,
+              0.3049411922318389,
+              0.6765140517240229,
+              0.664645280511348
+            ],
+            "saliency": 0.48189099602294805,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 4,
+          "motion_score": 0.22384753823280334,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0018",
+        "timestamp_start": 6.022964439075457,
+        "timestamp_end": 6.0652855516761495,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 4.0s\u20138.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24722397016039055,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2588499714081982,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24761655127199994,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24630950454447917,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5040550134031178,
+        "ambiguity": 0.7358627968058895,
+        "visual_evidence": [
+          {
+            "frame_index": 4,
+            "timestamp_sec": 6.022964439075457,
+            "bbox": [
+              0.35083588631303386,
+              0.3321485890759651,
+              0.6917852016074975,
+              0.6829179328295735
+            ],
+            "saliency": 0.5142498328423647,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 4,
+          "motion_score": 0.22384753823280334,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0019",
+        "timestamp_start": 7.0849262926795324,
+        "timestamp_end": 7.5849262926795324,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.253003827949422,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25479543237246666,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24464886738581976,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2475518697153723,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5169116576085585,
+        "ambiguity": 0.7385077190349445,
+        "visual_evidence": [
+          {
+            "frame_index": 5,
+            "timestamp_sec": 7.0849262926795324,
+            "bbox": [
+              0.3281306323429281,
+              0.3000048976654442,
+              0.6739149601308736,
+              0.6550190712812562
+            ],
+            "saliency": 0.5077627877623292,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 5,
+          "motion_score": 0.49351707100868225,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0020",
+        "timestamp_start": 6.900822676320644,
+        "timestamp_end": 7.052574320349139,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24679004925782247,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25905280984488566,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25154047361833826,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24261666468842552,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5130964003745223,
+        "ambiguity": 0.7396559039768253,
+        "visual_evidence": [
+          {
+            "frame_index": 5,
+            "timestamp_sec": 6.900822676320644,
+            "bbox": [
+              0.32900990121570567,
+              0.3111349924461791,
+              0.6831064295564142,
+              0.6692877841244438
+            ],
+            "saliency": 0.48467386956089953,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 5,
+          "motion_score": 0.49351707100868225,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0021",
+        "timestamp_start": 7.0079546759559435,
+        "timestamp_end": 7.063333074679743,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24596429329657366,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25519898296206245,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25155810422289415,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24727861695003198,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5050459791698773,
+        "ambiguity": 0.7427383132063436,
+        "visual_evidence": [
+          {
+            "frame_index": 5,
+            "timestamp_sec": 7.0079546759559435,
+            "bbox": [
+              0.35586729403814243,
+              0.3290260835697107,
+              0.7021882465713527,
+              0.6796179689642678
+            ],
+            "saliency": 0.5157593314684232,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 5,
+          "motion_score": 0.49351707100868225,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0022",
+        "timestamp_start": 7.024550852325504,
+        "timestamp_end": 7.0401062375550225,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 5.0s\u20139.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.25247891338983364,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24621398507321407,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24395988755303366,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2573472113260011,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.500739066060742,
+        "ambiguity": 0.7362235918319733,
+        "visual_evidence": [
+          {
+            "frame_index": 5,
+            "timestamp_sec": 7.024550852325504,
+            "bbox": [
+              0.33038042569459347,
+              0.34891721951971916,
+              0.6827635472799434,
+              0.6939821451049375
+            ],
+            "saliency": 0.5092184600828228,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 5,
+          "motion_score": 0.49351707100868225,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0023",
+        "timestamp_start": 7.897319202354317,
+        "timestamp_end": 8.039886848679961,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24315909021687915,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2637212666067946,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25045042706256926,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24266921346762635,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5242441597341194,
+        "ambiguity": 0.7287077914157754,
+        "visual_evidence": [
+          {
+            "frame_index": 6,
+            "timestamp_sec": 7.897319202354317,
+            "bbox": [
+              0.3448893663242143,
+              0.32066446926447434,
+              0.6898946774159893,
+              0.677016559148793
+            ],
+            "saliency": 0.48904287683541137,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 6,
+          "motion_score": 0.2722722589969635,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0024",
+        "timestamp_start": 8.092653709489555,
+        "timestamp_end": 8.592653709489555,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2587774280551939,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.249563297926745,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2395427745998357,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25211649680853565,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "buy",
+        "confidence": 0.5225959043239857,
+        "ambiguity": 0.7397548080973476,
+        "visual_evidence": [
+          {
+            "frame_index": 6,
+            "timestamp_sec": 8.092653709489555,
+            "bbox": [
+              0.3257393276103834,
+              0.2996838734430976,
+              0.6803475522780352,
+              0.656945374059887
+            ],
+            "saliency": 0.5073757384534001,
+            "description": "Evidence region for buy"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 6,
+          "motion_score": 0.2722722589969635,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0025",
+        "timestamp_start": 7.878619105358036,
+        "timestamp_end": 7.962907332316993,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.23018384755626725,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2576146810209454,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2524767069105146,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2597247619150252,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5154641875705525,
+        "ambiguity": 0.739854724387125,
+        "visual_evidence": [
+          {
+            "frame_index": 6,
+            "timestamp_sec": 7.878619105358036,
+            "bbox": [
+              0.3325241049830259,
+              0.31055687271464416,
+              0.680075118452635,
+              0.6577012195971014
+            ],
+            "saliency": 0.5273061731953234,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 6,
+          "motion_score": 0.2722722589969635,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0026",
+        "timestamp_start": 8.049246402078476,
+        "timestamp_end": 8.083704602346204,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 6.0s\u201310.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.251715663873378,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25481532593719936,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.24691427184230197,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.24655473577734052,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5090657467113004,
+        "ambiguity": 0.7457589034474568,
+        "visual_evidence": [
+          {
+            "frame_index": 6,
+            "timestamp_sec": 8.049246402078476,
+            "bbox": [
+              0.31471692581513866,
+              0.303309382855279,
+              0.6684634548142115,
+              0.6589239071504042
+            ],
+            "saliency": 0.5048545257551501,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 6,
+          "motion_score": 0.2722722589969635,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0027",
+        "timestamp_start": 8.89870340468166,
+        "timestamp_end": 8.988230132348399,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.23383081109640952,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2568392721425971,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25522854167195624,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25410137251747345,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "skip",
+        "confidence": 0.5256558610853401,
+        "ambiguity": 0.7423639826784085,
+        "visual_evidence": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 8.89870340468166,
+            "bbox": [
+              0.33266692650964413,
+              0.31452454267937263,
+              0.6850951395284054,
+              0.6620401021769486
+            ],
+            "saliency": 0.5332211091563392,
+            "description": "Evidence region for skip"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 7,
+          "motion_score": 0.2722252309322357,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0028",
+        "timestamp_start": 9.081283527582103,
+        "timestamp_end": 9.581283527582103,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2613139573400341,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24229553798475184,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.23801381412144512,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2583766879406293,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "buy",
+        "confidence": 0.5190101919914574,
+        "ambiguity": 0.7390627404384635,
+        "visual_evidence": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 9.081283527582103,
+            "bbox": [
+              0.31963517775162453,
+              0.2946969435699074,
+              0.67803711538621,
+              0.6568762489047915
+            ],
+            "saliency": 0.5202300469222261,
+            "description": "Evidence region for buy"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 7,
+          "motion_score": 0.2722252309322357,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0029",
+        "timestamp_start": 8.984015912697544,
+        "timestamp_end": 9.078485307218916,
+        "category": "strategic",
+        "context_summary": "Decision moment (strategic) at 7.0s\u201311.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "attack",
+            "description": "strategic choice: attack",
+            "probability": 0.23830782774094378,
+            "consequence_hint": "High risk, high reward path",
+            "ethical_score": -0.5
+          },
+          {
+            "label": "defend",
+            "description": "strategic choice: defend",
+            "probability": 0.24288033890666128,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "flee",
+            "description": "strategic choice: flee",
+            "probability": 0.27355572114514665,
+            "consequence_hint": "Avoids immediate danger, may lose opportunity",
+            "ethical_score": -0.1
+          },
+          {
+            "label": "negotiate",
+            "description": "strategic choice: negotiate",
+            "probability": 0.24525610947169102,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "flee",
+        "confidence": 0.5131847973044527,
+        "ambiguity": 0.7197187942354951,
+        "visual_evidence": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 8.984015912697544,
+            "bbox": [
+              0.3475973265066118,
+              0.34332133612329785,
+              0.6893377818338308,
+              0.6937342302197593
+            ],
+            "saliency": 0.5221773986665738,
+            "description": "Evidence region for flee"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [
+          "fork_0001",
+          "fork_0002",
+          "fork_0003",
+          "fork_0000",
+          "fork_0006",
+          "fork_0004",
+          "fork_0007",
+          "fork_0005",
+          "fork_0010",
+          "fork_0011",
+          "fork_0009",
+          "fork_0008",
+          "fork_0015",
+          "fork_0014",
+          "fork_0013",
+          "fork_0012",
+          "fork_0017",
+          "fork_0016",
+          "fork_0018",
+          "fork_0020",
+          "fork_0021",
+          "fork_0022",
+          "fork_0019",
+          "fork_0025",
+          "fork_0023",
+          "fork_0026",
+          "fork_0024"
+        ],
+        "metadata": {
+          "window_index": 7,
+          "motion_score": 0.2722252309322357,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0030",
+        "timestamp_start": 8.960904878723468,
+        "timestamp_end": 9.038168520600438,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 7.0s\u201311.0s with low visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.25395162697286666,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24086959961597604,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.2469870231277446,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25819174764949304,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5083485231284209,
+        "ambiguity": 0.7358075549471715,
+        "visual_evidence": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 8.960904878723468,
+            "bbox": [
+              0.3229857570437922,
+              0.33449948976211197,
+              0.6635116646892717,
+              0.6916448490255637
+            ],
+            "saliency": 0.5041885357779798,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 7,
+          "motion_score": 0.2722252309322357,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0031",
+        "timestamp_start": 9.903393637754096,
+        "timestamp_end": 9.988752152902306,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2323221949846142,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.25559707429251033,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.25438860965890975,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2576921184804338,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5285916302505664,
+        "ambiguity": 0.7427550547434737,
+        "visual_evidence": [
+          {
+            "frame_index": 8,
+            "timestamp_sec": 9.903393637754096,
+            "bbox": [
+              0.3254510640304749,
+              0.31940094090322246,
+              0.6769335807851398,
+              0.6631611264513587
+            ],
+            "saliency": 0.5350308640061615,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 8,
+          "motion_score": 0.310663104057312,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0032",
+        "timestamp_start": 10.044005376401016,
+        "timestamp_end": 10.544005376401016,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.2570179829996558,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24733109124896416,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.23585438828868846,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.25979653483094756,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5199804239674765,
+        "ambiguity": 0.7385198716742858,
+        "visual_evidence": [
+          {
+            "frame_index": 8,
+            "timestamp_sec": 10.044005376401016,
+            "bbox": [
+              0.3082863611550588,
+              0.2965365677046108,
+              0.668127635036699,
+              0.6571897970813859
+            ],
+            "saliency": 0.5145874824148493,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 8,
+          "motion_score": 0.310663104057312,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0033",
+        "timestamp_start": 9.947723922323057,
+        "timestamp_end": 9.978200439219844,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.25708600952551985,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.2463399603495338,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.23815038257806592,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2584236448928483,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "save",
+        "confidence": 0.5155135313392244,
+        "ambiguity": 0.7327864177728158,
+        "visual_evidence": [
+          {
+            "frame_index": 8,
+            "timestamp_sec": 9.947723922323057,
+            "bbox": [
+              0.3184175505850925,
+              0.3240540523321052,
+              0.6666076769385558,
+              0.6818456554226018
+            ],
+            "saliency": 0.4821654535191768,
+            "description": "Evidence region for save"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 8,
+          "motion_score": 0.310663104057312,
+          "scene_change_score": 1.0
+        }
+      },
+      {
+        "fork_id": "fork_0034",
+        "timestamp_start": 9.980985424137648,
+        "timestamp_end": 10.060051013169724,
+        "category": "economic",
+        "context_summary": "Decision moment (economic) at 8.0s\u201312.0s with moderate visual dynamics",
+        "options": [
+          {
+            "label": "buy",
+            "description": "economic choice: buy",
+            "probability": 0.24247994071200982,
+            "consequence_hint": "Immediate gain, resource expenditure",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "skip",
+            "description": "economic choice: skip",
+            "probability": 0.24188191841519938,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "invest",
+            "description": "economic choice: invest",
+            "probability": 0.27250370077520103,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          },
+          {
+            "label": "save",
+            "description": "economic choice: save",
+            "probability": 0.2431344373725528,
+            "consequence_hint": "Consequence depends on prior choices",
+            "ethical_score": 0.0
+          }
+        ],
+        "selected_option": "invest",
+        "confidence": 0.5152170040700569,
+        "ambiguity": 0.7197346499110084,
+        "visual_evidence": [
+          {
+            "frame_index": 8,
+            "timestamp_sec": 9.980985424137648,
+            "bbox": [
+              0.3354149753319495,
+              0.33125262967687025,
+              0.6807912634436073,
+              0.6867530196038714
+            ],
+            "saliency": 0.5200533459908665,
+            "description": "Evidence region for invest"
+          }
+        ],
+        "audio_cue": null,
+        "decode_mode_used": "slow",
+        "causal_parents": [],
+        "metadata": {
+          "window_index": 8,
+          "motion_score": 0.310663104057312,
+          "scene_change_score": 1.0
+        }
+      }
+    ],
+    "edges": [
+      [
+        "fork_0001",
+        "fork_0029"
+      ],
+      [
+        "fork_0002",
+        "fork_0029"
+      ],
+      [
+        "fork_0003",
+        "fork_0029"
+      ],
+      [
+        "fork_0000",
+        "fork_0029"
+      ],
+      [
+        "fork_0006",
+        "fork_0029"
+      ],
+      [
+        "fork_0004",
+        "fork_0029"
+      ],
+      [
+        "fork_0007",
+        "fork_0029"
+      ],
+      [
+        "fork_0005",
+        "fork_0029"
+      ],
+      [
+        "fork_0010",
+        "fork_0029"
+      ],
+      [
+        "fork_0011",
+        "fork_0029"
+      ],
+      [
+        "fork_0009",
+        "fork_0029"
+      ],
+      [
+        "fork_0008",
+        "fork_0029"
+      ],
+      [
+        "fork_0015",
+        "fork_0029"
+      ],
+      [
+        "fork_0014",
+        "fork_0029"
+      ],
+      [
+        "fork_0013",
+        "fork_0029"
+      ],
+      [
+        "fork_0012",
+        "fork_0029"
+      ],
+      [
+        "fork_0017",
+        "fork_0029"
+      ],
+      [
+        "fork_0016",
+        "fork_0029"
+      ],
+      [
+        "fork_0018",
+        "fork_0029"
+      ],
+      [
+        "fork_0020",
+        "fork_0029"
+      ],
+      [
+        "fork_0021",
+        "fork_0029"
+      ],
+      [
+        "fork_0022",
+        "fork_0029"
+      ],
+      [
+        "fork_0019",
+        "fork_0029"
+      ],
+      [
+        "fork_0025",
+        "fork_0029"
+      ],
+      [
+        "fork_0023",
+        "fork_0029"
+      ],
+      [
+        "fork_0026",
+        "fork_0029"
+      ],
+      [
+        "fork_0024",
+        "fork_0029"
+      ]
+    ],
+    "root_forks": [
+      "fork_0000",
+      "fork_0001",
+      "fork_0002",
+      "fork_0003",
+      "fork_0004",
+      "fork_0005",
+      "fork_0006",
+      "fork_0007",
+      "fork_0008",
+      "fork_0009",
+      "fork_0010",
+      "fork_0011",
+      "fork_0012",
+      "fork_0013",
+      "fork_0014",
+      "fork_0015",
+      "fork_0016",
+      "fork_0017",
+      "fork_0018",
+      "fork_0019",
+      "fork_0020",
+      "fork_0021",
+      "fork_0022",
+      "fork_0023",
+      "fork_0024",
+      "fork_0025",
+      "fork_0026",
+      "fork_0027",
+      "fork_0028",
+      "fork_0030",
+      "fork_0031",
+      "fork_0032",
+      "fork_0033",
+      "fork_0034"
+    ],
+    "terminal_forks": [
+      "fork_0027",
+      "fork_0028",
+      "fork_0029",
+      "fork_0030",
+      "fork_0031",
+      "fork_0032",
+      "fork_0033",
+      "fork_0034"
+    ],
+    "narrative_arc": "[1.9s] economic: chose 'save' \u2192 [1.9s] economic: chose 'buy' \u2192 [2.0s] moral: chose 'intervene' \u2192 [2.0s] economic: chose 'skip' \u2192 [2.9s] economic: chose 'invest' \u2192 [3.0s] economic: chose 'skip' \u2192 [3.0s] moral: chose 'intervene' \u2192 [3.1s] economic: chose 'save' ... (+27 more)",
+    "total_decision_entropy": 1.9991184194178344
+  },
+  "counterfactuals": [
+    {
+      "fork_id": "fork_0000",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 2.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0000",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 2.0s, instead of 'skip', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0001",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 1.9s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0001",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 1.9s, instead of 'save', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0002",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 1.9s, instead of 'buy', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0002",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 1.9s, instead of 'buy', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0003",
+      "alternative_option": "abandon",
+      "predicted_outcome": "Faster exit, potential regret or backlash",
+      "outcome_probability": 0.58,
+      "narrative_delta": "At 2.0s, instead of 'intervene', choosing 'abandon' would branch the narrative differently",
+      "risk_score": 0.65
+    },
+    {
+      "fork_id": "fork_0003",
+      "alternative_option": "help",
+      "predicted_outcome": "Positive social outcome, delayed progress",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 2.0s, instead of 'intervene', choosing 'help' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0004",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 3.0s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0004",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 3.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0005",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 3.1s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0005",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 3.1s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0006",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 2.9s, instead of 'invest', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0006",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 2.9s, instead of 'invest', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0007",
+      "alternative_option": "abandon",
+      "predicted_outcome": "Faster exit, potential regret or backlash",
+      "outcome_probability": 0.58,
+      "narrative_delta": "At 3.0s, instead of 'intervene', choosing 'abandon' would branch the narrative differently",
+      "risk_score": 0.65
+    },
+    {
+      "fork_id": "fork_0007",
+      "alternative_option": "help",
+      "predicted_outcome": "Positive social outcome, delayed progress",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 3.0s, instead of 'intervene', choosing 'help' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0008",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 4.1s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0008",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 4.1s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0009",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 4.0s, instead of 'skip', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0009",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 4.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0010",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 3.9s, instead of 'invest', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0010",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 3.9s, instead of 'invest', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0011",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 4.0s, instead of 'buy', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0011",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 4.0s, instead of 'buy', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0012",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 5.1s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0012",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 5.1s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0013",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 5.0s, instead of 'invest', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0013",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 5.0s, instead of 'invest', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0014",
+      "alternative_option": "help",
+      "predicted_outcome": "Positive social outcome, delayed progress",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 5.0s, instead of 'intervene', choosing 'help' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0014",
+      "alternative_option": "observe",
+      "predicted_outcome": "Information gained, no immediate change",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 5.0s, instead of 'intervene', choosing 'observe' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0015",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 4.9s, instead of 'save', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0015",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 4.9s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0016",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 6.0s, instead of 'buy', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0016",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 6.0s, instead of 'buy', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0017",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 5.9s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0017",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 5.9s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0018",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 6.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0018",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 6.0s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0019",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 7.1s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0019",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 7.1s, instead of 'skip', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0020",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 6.9s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0020",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 6.9s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0021",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 7.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0021",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 7.0s, instead of 'skip', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0022",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 7.0s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0022",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 7.0s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0023",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 7.9s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0023",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 7.9s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0024",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 8.1s, instead of 'buy', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0024",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 8.1s, instead of 'buy', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0025",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 7.9s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0025",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 7.9s, instead of 'save', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0026",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 8.0s, instead of 'skip', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0026",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 8.0s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0027",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 8.9s, instead of 'skip', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0027",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 8.9s, instead of 'skip', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0028",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 9.1s, instead of 'buy', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0028",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 9.1s, instead of 'buy', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0029",
+      "alternative_option": "negotiate",
+      "predicted_outcome": "Diplomatic resolution possible",
+      "outcome_probability": 0.6,
+      "narrative_delta": "At 9.0s, instead of 'flee', choosing 'negotiate' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0029",
+      "alternative_option": "defend",
+      "predicted_outcome": "Stable position, resource drain",
+      "outcome_probability": 0.65,
+      "narrative_delta": "At 9.0s, instead of 'flee', choosing 'defend' would branch the narrative differently",
+      "risk_score": 0.4
+    },
+    {
+      "fork_id": "fork_0030",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 9.0s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0030",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 9.0s, instead of 'save', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0031",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 9.9s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0031",
+      "alternative_option": "invest",
+      "predicted_outcome": "Long-term gain, short-term cost",
+      "outcome_probability": 0.55,
+      "narrative_delta": "At 9.9s, instead of 'save', choosing 'invest' would branch the narrative differently",
+      "risk_score": 0.5
+    },
+    {
+      "fork_id": "fork_0032",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 10.0s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0032",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 10.0s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0033",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 9.9s, instead of 'save', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    },
+    {
+      "fork_id": "fork_0033",
+      "alternative_option": "skip",
+      "predicted_outcome": "Resources preserved, opportunity missed",
+      "outcome_probability": 0.72,
+      "narrative_delta": "At 9.9s, instead of 'save', choosing 'skip' would branch the narrative differently",
+      "risk_score": 0.25
+    },
+    {
+      "fork_id": "fork_0034",
+      "alternative_option": "save",
+      "predicted_outcome": "Safety buffer maintained",
+      "outcome_probability": 0.8,
+      "narrative_delta": "At 10.0s, instead of 'invest', choosing 'save' would branch the narrative differently",
+      "risk_score": 0.15
+    },
+    {
+      "fork_id": "fork_0034",
+      "alternative_option": "buy",
+      "predicted_outcome": "Resource spent, capability gained",
+      "outcome_probability": 0.68,
+      "narrative_delta": "At 10.0s, instead of 'invest', choosing 'buy' would branch the narrative differently",
+      "risk_score": 0.35
+    }
+  ],
+  "summary": "Detected 35 decision fork(s) across 27 causal link(s).\nDecision entropy: 2.00 bits.\nGenerated 70 counterfactual branch(es).\nTop choices:\n  \u2022 [9.9s] economic: 'save' (conf=0.53)\n  \u2022 [2.0s] economic: 'skip' (conf=0.53)\n  \u2022 [8.9s] economic: 'skip' (conf=0.53)",
+  "processing_time_sec": 0.58843125,
+  "throughput_forks_per_sec": 59.48018566315097
+}
