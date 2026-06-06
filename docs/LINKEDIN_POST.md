@@ -22,7 +22,7 @@ We built an open-source autonomous driving AI inspired by Tesla FSD and BYD DiPi
 
 Tested on real urban dashcam video (CC0). The AI controls steering, throttle, and braking — hands-free.
 
-Open source on GitHub: [ADD YOUR REPO URL]
+Open source on GitHub: https://github.com/Yaxin02/choicesphere-autodrive-ai
 
 #AI #AutonomousDriving #ComputerVision #Tesla #BYD #OpenSource #MachineLearning #AutoPilot
 
@@ -32,6 +32,6 @@ Open source on GitHub: [ADD YOUR REPO URL]
 
 Nous avons développé une IA de conduite autonome inspirée de Tesla FSD et BYD DiPilot. Elle analyse une vraie vidéo dashcam et affiche les décisions en temps réel : STOP, MORE SPEED, SLOW DOWN, KEEP DISTANCE…
 
-Testée sur une vraie conduite urbaine. Open source sur GitHub : [ADD YOUR REPO URL]
+Testée sur une vraie conduite urbaine. Open source sur GitHub : https://github.com/Yaxin02/choicesphere-autodrive-ai
 
 #IA #ConduiteAutonome #ComputerVision #Tesla #BYD #OpenSource

@@ -33,7 +33,7 @@ Output video for LinkedIn:
 `demo/real_driving/output/linkedin_autodrive_ai.mp4`
 
 **Suggested LinkedIn post:**
-> Our AI drives the car — no human needed. Tesla/BYD-style autopilot decisions (STOP, MORE SPEED, SLOW DOWN) tested on real dashcam footage. Open source: [your-github-repo-url]
+> Our AI drives the car — no human needed. Tesla/BYD-style autopilot decisions (STOP, MORE SPEED, SLOW DOWN) tested on real dashcam footage. Open source: https://github.com/Yaxin02/choicesphere-autodrive-ai
 
 ---
 
