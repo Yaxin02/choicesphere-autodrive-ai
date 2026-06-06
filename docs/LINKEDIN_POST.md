@@ -1,37 +1,58 @@
-# LinkedIn Post — AutoDrive AI Demo
+# Publication LinkedIn — AutoDrive AI (Français)
 
-## Video file (local)
-`demo/real_driving/output/linkedin_autodrive_ai.mp4`
+## Vidéo à publier (4K Ultra HD)
+`demo/real_driving/output/linkedin_autodrive_ai_4k.mp4`
 
-Generate it:
+Générer la vidéo :
 ```bash
 python3 scripts/test_real_video.py
 ```
 
-## Suggested post (English)
+---
 
-**Our AI drives the car — no human required.**
+## Texte de publication LinkedIn (copier-coller)
 
-We built an open-source autonomous driving AI inspired by Tesla FSD and BYD DiPilot. It analyzes real dashcam footage and displays live decisions:
+🚗 **Notre IA conduit la voiture — aucun humain requis.**
 
-- STOP
-- MORE SPEED
-- SLOW DOWN
-- KEEP DISTANCE
-- STEER LEFT / RIGHT
+Je suis fier de partager **ChoiceSphere AutoDrive AI**, un modèle open-source de conduite autonome que j'ai développé. Il analyse une vraie vidéo dashcam et affiche en temps réel les décisions de l'IA :
 
-Tested on real urban dashcam video (CC0). The AI controls steering, throttle, and braking — hands-free.
+✅ **STOP** — arrêt automatique
+✅ **MORE SPEED** — accélération intelligente
+✅ **SLOW DOWN** — ralentissement de sécurité
+✅ **KEEP DISTANCE** — maintien de distance
+✅ **STEER LEFT / RIGHT** — correction de trajectoire
 
-Open source on GitHub: https://github.com/Yaxin02/choicesphere-autodrive-ai
+🔬 **Technologie utilisée :**
+Cette approche s'inspire des systèmes déployés par les plus grands acteurs mondiaux de l'automobile :
+- **Tesla FSD** (Full Self-Driving) — réseau de neurones vision par caméra
+- **BYD DiPilot** — conduite autonome L2+ et planification de trajectoire
+- Perception visuelle → planification IA → actionnement (direction, accélération, freinage)
 
-#AI #AutonomousDriving #ComputerVision #Tesla #BYD #OpenSource #MachineLearning #AutoPilot
+Comme Tesla et BYD, notre modèle utilise uniquement la **vision par caméra** pour comprendre la route, détecter les véhicules, les feux tricolores et prendre des décisions — **sans intervention humaine**.
 
-## Suggested post (French)
+🎬 Testé sur une **vraie conduite urbaine** (dashcam réelle, 4K Ultra HD).
 
-**Notre IA conduit la voiture — aucun humain requis.**
+📂 **Code open source :**
+https://github.com/Yaxin02/choicesphere-autodrive-ai
 
-Nous avons développé une IA de conduite autonome inspirée de Tesla FSD et BYD DiPilot. Elle analyse une vraie vidéo dashcam et affiche les décisions en temps réel : STOP, MORE SPEED, SLOW DOWN, KEEP DISTANCE…
+🤖 **Modèle :** ChoiceSphere AutoDrive AI
+- Perception : détection voies, véhicules, feux tricolores
+- Cerveau IA : décisions Tesla/BYD-style en temps réel
+- Overlay HUD : affichage des décisions sur la vidéo
 
-Testée sur une vraie conduite urbaine. Open source sur GitHub : https://github.com/Yaxin02/choicesphere-autodrive-ai
+---
 
-#IA #ConduiteAutonome #ComputerVision #Tesla #BYD #OpenSource
+#IA #IntelligenceArtificielle #ConduiteAutonome #AutonomousDriving #ComputerVision #DeepLearning #Tesla #BYD #DiPilot #FSD #AutoPilot #OpenSource #MachineLearning #Innovation #Tech #VoitureAutonome #SmartDriving
+
+---
+
+## Version courte (si limite de caractères)
+
+🚗 Notre IA conduit seule — inspirée de **Tesla FSD** et **BYD DiPilot**.
+
+Décisions en temps réel : STOP, MORE SPEED, SLOW DOWN, KEEP DISTANCE.
+Testé sur vraie dashcam — **4K Ultra HD**.
+
+🔗 GitHub : https://github.com/Yaxin02/choicesphere-autodrive-ai
+
+#IA #ConduiteAutonome #Tesla #BYD #OpenSource #ComputerVision

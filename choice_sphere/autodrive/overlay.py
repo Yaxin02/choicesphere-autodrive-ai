@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import List, Tuple
+from typing import List
 
 import cv2
 import numpy as np
@@ -44,28 +44,31 @@ DECISION_COLORS = {
 
 
 class AutopilotOverlay:
+    """HUD overlay — UI scales automatically for 1080p / 4K frames."""
+
     def render(self, frame: np.ndarray, driving: DrivingFrame) -> np.ndarray:
         out = frame.copy()
-        self._draw_lanes(out, driving)
-        self._draw_objects(out, driving.detected_objects)
-        self._draw_decision_badge(out, driving)
-        self._draw_hud_panel(out, driving)
-        self._draw_autopilot_banner(out, driving)
-        self._draw_speed(out, driving)
-        self._draw_speed_arrow(out, driving)
+        h = out.shape[0]
+        s = h / 720.0  # scale factor vs 720p reference
+
+        self._draw_lanes(out, driving, s)
+        self._draw_objects(out, driving.detected_objects, s)
+        self._draw_decision_badge(out, driving, s)
+        self._draw_hud_panel(out, driving, s)
+        self._draw_autopilot_banner(out, driving, s)
+        self._draw_speed(out, driving, s)
+        self._draw_speed_arrow(out, driving, s)
         return out
 
-    def _draw_decision_badge(self, frame: np.ndarray, d: DrivingFrame) -> None:
-        """Large center-bottom AI decision — STOP / MORE SPEED / SLOW DOWN etc."""
+    def _draw_decision_badge(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
         command = d.decision_command.upper()
         color = DECISION_COLORS.get(d.primary_action, COLORS["accent"])
 
-        # Pulsing red border for STOP
-        thickness = 4 if d.primary_action == DrivingAction.STOP else 3
-        badge_w, badge_h = 420, 90
+        thickness = max(2, int(4 * s))
+        badge_w, badge_h = int(420 * s), int(90 * s)
         x1 = (w - badge_w) // 2
-        y1 = h - 160
+        y1 = h - int(160 * s)
         x2, y2 = x1 + badge_w, y1 + badge_h
 
         overlay = frame.copy()
@@ -73,40 +76,38 @@ class AutopilotOverlay:
         cv2.addWeighted(overlay, 0.88, frame, 0.12, 0, frame)
         cv2.rectangle(frame, (x1, y1), (x2, y2), color, thickness)
 
-        # Big decision word
-        font_scale = 1.4 if len(command) <= 12 else 1.0
-        text_size = cv2.getTextSize(command, cv2.FONT_HERSHEY_DUPLEX, font_scale, 3)[0]
+        font_scale = (1.4 if len(command) <= 12 else 1.0) * s
+        thick = max(2, int(3 * s))
+        text_size = cv2.getTextSize(command, cv2.FONT_HERSHEY_DUPLEX, font_scale, thick)[0]
         tx = x1 + (badge_w - text_size[0]) // 2
-        ty = y1 + 48
-        cv2.putText(frame, command, (tx, ty), cv2.FONT_HERSHEY_DUPLEX, font_scale, color, 3, cv2.LINE_AA)
+        ty = y1 + int(48 * s)
+        cv2.putText(frame, command, (tx, ty), cv2.FONT_HERSHEY_DUPLEX, font_scale, color, thick, cv2.LINE_AA)
 
-        # Detail line
         detail = d.decision_detail.replace("AI decision: ", "")
         cv2.putText(
-            frame, detail[:55], (x1 + 12, y1 + 78),
-            cv2.FONT_HERSHEY_SIMPLEX, 0.42, COLORS["text"], 1, cv2.LINE_AA,
+            frame, detail[:55], (x1 + int(12 * s), y1 + int(78 * s)),
+            cv2.FONT_HERSHEY_SIMPLEX, 0.42 * s, COLORS["text"], max(1, int(s)), cv2.LINE_AA,
         )
 
-    def _draw_speed_arrow(self, frame: np.ndarray, d: DrivingFrame) -> None:
-        """Arrow showing speed direction: up=more speed, down=slow/stop."""
+    def _draw_speed_arrow(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
-        cx, cy = w - 55, h - 120
+        cx, cy = w - int(55 * s), h - int(120 * s)
         action = d.primary_action
 
         if action in (DrivingAction.STOP, DrivingAction.BRAKE, DrivingAction.DECELERATE, DrivingAction.YIELD):
-            label, arrow_color, dy = "▼ SLOW", COLORS["brake"], 18
+            label, arrow_color, dy = "▼ SLOW", COLORS["brake"], int(18 * s)
         elif action == DrivingAction.ACCELERATE:
-            label, arrow_color, dy = "▲ FASTER", COLORS["accel"], -18
+            label, arrow_color, dy = "▲ FASTER", COLORS["accel"], -int(18 * s)
         elif action == DrivingAction.FOLLOW_VEHICLE:
-            label, arrow_color, dy = "▼ DIST", COLORS["warning"], 14
+            label, arrow_color, dy = "▼ DIST", COLORS["warning"], int(14 * s)
         else:
             label, arrow_color, dy = "═ HOLD", COLORS["maintain"], 0
 
-        cv2.putText(frame, label, (cx - 38, cy), cv2.FONT_HERSHEY_SIMPLEX, 0.38, arrow_color, 1, cv2.LINE_AA)
+        cv2.putText(frame, label, (cx - int(38 * s), cy), cv2.FONT_HERSHEY_SIMPLEX, 0.38 * s, arrow_color, max(1, int(s)), cv2.LINE_AA)
         if dy != 0:
-            cv2.arrowedLine(frame, (cx, cy + 10), (cx, cy + 10 + dy), arrow_color, 2, tipLength=0.4)
+            cv2.arrowedLine(frame, (cx, cy + int(10 * s)), (cx, cy + int(10 * s) + dy), arrow_color, max(1, int(2 * s)), tipLength=0.4)
 
-    def _draw_autopilot_banner(self, frame: np.ndarray, d: DrivingFrame) -> None:
+    def _draw_autopilot_banner(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
         if d.autopilot_mode.value == "autopilot":
             text = "AUTOPILOT  |  AI DRIVING  |  NO HUMAN REQUIRED"
@@ -115,31 +116,33 @@ class AutopilotOverlay:
             text = "MANUAL MODE  |  HUMAN DRIVER"
             color = COLORS["warning"]
 
-        cv2.rectangle(frame, (0, 0), (w, 36), COLORS["bg"], -1)
-        cv2.putText(frame, text, (12, 24), cv2.FONT_HERSHEY_SIMPLEX, 0.55, color, 2, cv2.LINE_AA)
+        cv2.rectangle(frame, (0, 0), (w, int(36 * s)), COLORS["bg"], -1)
+        cv2.putText(frame, text, (int(12 * s), int(24 * s)), cv2.FONT_HERSHEY_SIMPLEX, 0.55 * s, color, max(1, int(2 * s)), cv2.LINE_AA)
 
-    def _draw_speed(self, frame: np.ndarray, d: DrivingFrame) -> None:
+    def _draw_speed(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
         speed_text = f"{d.speed_kmh:.0f}"
         ring_color = COLORS["stop"] if d.speed_kmh < 2 and d.primary_action == DrivingAction.STOP else COLORS["accent"]
-        cv2.circle(frame, (w - 55, h - 55), 42, COLORS["panel"], -1)
-        cv2.circle(frame, (w - 55, h - 55), 42, ring_color, 2)
-        cv2.putText(frame, speed_text, (w - 80, h - 48), cv2.FONT_HERSHEY_SIMPLEX, 0.9, COLORS["text"], 2)
-        cv2.putText(frame, "km/h", (w - 78, h - 28), cv2.FONT_HERSHEY_SIMPLEX, 0.35, ring_color, 1)
+        r = int(42 * s)
+        cx, cy = w - int(55 * s), h - int(55 * s)
+        cv2.circle(frame, (cx, cy), r, COLORS["panel"], -1)
+        cv2.circle(frame, (cx, cy), r, ring_color, max(1, int(2 * s)))
+        cv2.putText(frame, speed_text, (cx - int(25 * s), cy - int(7 * s)), cv2.FONT_HERSHEY_SIMPLEX, 0.9 * s, COLORS["text"], max(1, int(2 * s)))
+        cv2.putText(frame, "km/h", (cx - int(23 * s), cy + int(13 * s)), cv2.FONT_HERSHEY_SIMPLEX, 0.35 * s, ring_color, max(1, int(s)))
         if d.target_speed_kmh >= 0:
-            cv2.putText(frame, f"→{d.target_speed_kmh:.0f}", (w - 82, h - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.32, COLORS["text"], 1)
+            cv2.putText(frame, f"→{d.target_speed_kmh:.0f}", (cx - int(27 * s), cy + int(28 * s)), cv2.FONT_HERSHEY_SIMPLEX, 0.32 * s, COLORS["text"], max(1, int(s)))
 
-    def _draw_hud_panel(self, frame: np.ndarray, d: DrivingFrame) -> None:
+    def _draw_hud_panel(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
-        panel_h = min(200, 32 + len(d.ai_messages[:7]) * 22)
+        panel_h = min(int(200 * s), int(32 * s) + len(d.ai_messages[:7]) * int(22 * s))
         overlay = frame.copy()
-        cv2.rectangle(overlay, (8, 44), (w - 8, 44 + panel_h), COLORS["panel"], -1)
+        cv2.rectangle(overlay, (int(8 * s), int(44 * s)), (w - int(8 * s), int(44 * s) + panel_h), COLORS["panel"], -1)
         cv2.addWeighted(overlay, 0.82, frame, 0.18, 0, frame)
 
         action_color = DECISION_COLORS.get(d.primary_action, COLORS["accent"])
         cv2.putText(
-            frame, f"AI Decision: {d.decision_command}", (16, 66),
-            cv2.FONT_HERSHEY_SIMPLEX, 0.52, action_color, 2, cv2.LINE_AA,
+            frame, f"AI Decision: {d.decision_command}", (int(16 * s), int(66 * s)),
+            cv2.FONT_HERSHEY_SIMPLEX, 0.52 * s, action_color, max(1, int(2 * s)), cv2.LINE_AA,
         )
 
         for i, msg in enumerate(d.ai_messages[:7]):
@@ -154,18 +157,21 @@ class AutopilotOverlay:
                 color = COLORS["autopilot"]
             else:
                 color = COLORS["text"]
-            cv2.putText(frame, f"› {msg[:72]}", (16, 92 + i * 22), cv2.FONT_HERSHEY_SIMPLEX, 0.38, color, 1, cv2.LINE_AA)
+            cv2.putText(
+                frame, f"› {msg[:72]}", (int(16 * s), int(92 * s) + i * int(22 * s)),
+                cv2.FONT_HERSHEY_SIMPLEX, 0.38 * s, color, max(1, int(s)), cv2.LINE_AA,
+            )
 
-    def _draw_lanes(self, frame: np.ndarray, d: DrivingFrame) -> None:
+    def _draw_lanes(self, frame: np.ndarray, d: DrivingFrame, s: float) -> None:
         h, w = frame.shape[:2]
         left_x = int(w * 0.32 + d.lane_offset * w * 0.05)
         right_x = int(w * 0.68 + d.lane_offset * w * 0.05)
         pts_left = self._perspective_line(left_x, h, w)
         pts_right = self._perspective_line(right_x, h, w)
-        cv2.polylines(frame, [pts_left], False, COLORS["lane"], 2, cv2.LINE_AA)
-        cv2.polylines(frame, [pts_right], False, COLORS["lane"], 2, cv2.LINE_AA)
+        cv2.polylines(frame, [pts_left], False, COLORS["lane"], max(1, int(2 * s)), cv2.LINE_AA)
+        cv2.polylines(frame, [pts_right], False, COLORS["lane"], max(1, int(2 * s)), cv2.LINE_AA)
 
-    def _draw_objects(self, frame: np.ndarray, objects: List[DetectedObject]) -> None:
+    def _draw_objects(self, frame: np.ndarray, objects: List[DetectedObject], s: float) -> None:
         h, w = frame.shape[:2]
         color_map = {
             "vehicle": COLORS["vehicle"],
@@ -178,11 +184,11 @@ class AutopilotOverlay:
             px1, py1 = int(x1 * w), int(y1 * h)
             px2, py2 = int(x2 * w), int(y2 * h)
             color = color_map.get(obj.label, COLORS["accent"])
-            cv2.rectangle(frame, (px1, py1), (px2, py2), color, 2)
+            cv2.rectangle(frame, (px1, py1), (px2, py2), color, max(1, int(2 * s)))
             label = obj.label.replace("_", " ")
             if obj.distance_m:
                 label += f" {obj.distance_m:.0f}m"
-            cv2.putText(frame, label, (px1, py1 - 4), cv2.FONT_HERSHEY_SIMPLEX, 0.35, color, 1)
+            cv2.putText(frame, label, (px1, py1 - int(4 * s)), cv2.FONT_HERSHEY_SIMPLEX, 0.35 * s, color, max(1, int(s)))
 
     @staticmethod
     def _perspective_line(base_x: int, h: int, w: int) -> np.ndarray:

@@ -9,6 +9,7 @@ from typing import Optional
 import cv2
 import numpy as np
 
+from choice_sphere.autodrive.encoder import HDVideoEncoder
 from choice_sphere.autodrive.overlay import AutopilotOverlay
 from choice_sphere.autodrive.perception import RoadPerception
 from choice_sphere.autodrive.pilot_brain import AIPilotBrain
@@ -23,9 +24,15 @@ class AutoDriveAnalyzer:
       camera perception → neural planning → autonomous actuation
     """
 
-    def __init__(self, target_speed_kmh: float = 60.0, autopilot: bool = True):
+    def __init__(
+        self,
+        target_speed_kmh: float = 60.0,
+        autopilot: bool = True,
+        output_quality: str = "4k",
+    ):
         self.target_speed = target_speed_kmh
         self.autopilot = autopilot
+        self.output_quality = output_quality
         self.overlay = AutopilotOverlay()
 
     def analyze(self, video_path: str, output_dir: str) -> AutoDriveReport:
@@ -35,15 +42,13 @@ class AutoDriveAnalyzer:
         report_json = str(out_dir / "autodrive_report.json")
 
         cap = cv2.VideoCapture(video_path)
-        fps = cap.get(cv2.CAP_PROP_FPS) or 24.0
+        fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
         w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
         h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
         total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
         duration = total / fps if fps else 0
 
-        fourcc = cv2.VideoWriter_fourcc(*"mp4v")
-        writer = cv2.VideoWriter(output_video, fourcc, fps, (w, h))
-
+        encoder = HDVideoEncoder(output_video, fps, (w, h), quality=self.output_quality)
         perception = RoadPerception(w, h)
         brain = AIPilotBrain(target_speed_kmh=self.target_speed, autopilot=self.autopilot)
 
@@ -61,7 +66,7 @@ class AutoDriveAnalyzer:
             perc = perception.analyze(rgb, prev_rgb)
             driving = brain.decide(idx, idx / fps, perc)
             rendered = self.overlay.render(rgb, driving)
-            writer.write(cv2.cvtColor(rendered, cv2.COLOR_RGB2BGR))
+            encoder.write(cv2.cvtColor(rendered, cv2.COLOR_RGB2BGR))
 
             frames_report.append(driving)
             if driving.autopilot_mode == AutopilotMode.AUTOPILOT:
@@ -71,7 +76,7 @@ class AutoDriveAnalyzer:
             idx += 1
 
         cap.release()
-        writer.release()
+        encoder.close()
 
         engaged_pct = (autopilot_frames / max(idx, 1)) * 100
         report = AutoDriveReport(
@@ -81,7 +86,7 @@ class AutoDriveAnalyzer:
             total_frames=idx,
             autopilot_engaged_pct=engaged_pct,
             avg_speed_kmh=float(np.mean(speeds)) if speeds else 0,
-            frames=frames_report[:: max(1, idx // 30)],  # sample for JSON
+            frames=frames_report[:: max(1, idx // 30)],
             summary=self._build_summary(engaged_pct, idx, brain.TECH_STACK),
             technology_stack=brain.TECH_STACK,
         )

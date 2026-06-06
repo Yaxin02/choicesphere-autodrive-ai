@@ -17,7 +17,7 @@ from choice_sphere.autodrive.analyzer import AutoDriveAnalyzer
 
 def create_driving_video(output_path: str, duration_sec: float = 15.0, fps: int = 24) -> str:
     """Synthetic forward-facing dashcam — road, lanes, vehicle ahead, traffic light."""
-    w, h = 854, 480
+    w, h = 1920, 1080
     fourcc = cv2.VideoWriter_fourcc(*"mp4v")
     out = cv2.VideoWriter(output_path, fourcc, fps, (w, h))
     total = int(duration_sec * fps)
@@ -93,7 +93,7 @@ def main():
     create_driving_video(video_path)
 
     print("[2/3] Running AI perception + autopilot decision engine...")
-    analyzer = AutoDriveAnalyzer(target_speed_kmh=60.0, autopilot=True)
+    analyzer = AutoDriveAnalyzer(target_speed_kmh=60.0, autopilot=True, output_quality="4k")
     report = analyzer.analyze(video_path, output_dir=str(demo_dir / "output"))
 
     print("[3/3] Done!\n")
